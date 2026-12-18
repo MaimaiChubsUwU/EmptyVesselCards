@@ -3,6 +3,7 @@
 	
 	Basic implementation of cards
 	Card art for all cards
+	Add text formatting for all cards
 	
 	SHORT-TERM TODO LIST-
 	
