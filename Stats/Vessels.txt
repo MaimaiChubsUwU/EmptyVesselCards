@@ -1,0 +1,11 @@
+
+	Name | Type | # | Set | Resource Cost / Value | Attack / Health | Abilities
+
+	Empty Vessel | Vessel | #1 | Launch Set | 0 / 0 | 1 / 1 | -
+	Standard Vessel | Vessel | #2 | Launch Set | 1 / 1 | 1 / 2 | -
+	Heavy Vessel | Vessel | #3 | Launch Set | 2 / 1 | 1 / 6 | -
+	Attack Vessel | Vessel | #4 | Launch Set | 2 / 1 | 3 / 2 | -
+	War Machine | Vessel | #5 | Launch Set | 6 / 3 | 4 / 4 | This Vessel cannot be Manufactured with Software.
+	Anti-Gravity | Vessel | #6 | Launch Set | 4 / 1 | 2 / 3 | This Vessel can Move 1 more time. It will not become Exhausted upon Traveling.
+	Reclaimed Military Vehicle | Vessel | #7 | Launch Set | 3 / 5 | 2 / 4 | When this Vessel Travels, it will bring Adjascent ally Vessels with it.
+	
